@@ -1,0 +1,453 @@
+# What If AI Brings a Renaissance?
+
+Sam Altman’s Renaissance analogy and Jamais Cascio’s idea of BANI raise a question for ordinary people: how do we prepare to start again?
+
+Original byline Marcus · 2026-12-08
+
+https://marcus-ql-zhu.github.io/hubenkendo/en/diary/ai-renaissance/
+
+## The other side of an elite ideal
+
+On December 6, 2026, OpenAI's Sam Altman spent 46 minutes on an a16z podcast with Ben Horowitz and host Erik Torenberg. When the conversation turned to the future, Horowitz said he'd been reading about the Industrial Revolution. He thought it was the best analogy for the moment we're in.
+
+Altman cut in before he finished.
+
+> First of all, I would suggest to read some about the Renaissance as well. I think this is going to feel more like the Renaissance than the Industrial Revolution. At least if things go well.
+
+He was suggesting that Horowitz read about the Renaissance alongside the Industrial Revolution. He thought what was coming would feel more like the former. Then came the qualification.
+
+> At least if things go well.
+
+That half sentence is the most important part of the interview.
+
+## An optimism that comes with a qualification
+
+In the same conversation, Altman argued for common limits on the pace of recursive AI self-improvement and against concentrating too much power in a single model or company. He criticized an AI-industry sales pitch that asks people to trade freedom for material wealth. Even hinting that you could be a happy pet would, he said, strike most Americans as horrifying. He also pointed to an uncomfortable mismatch. Machines work on machine time. People still work on human time.
+
+He invoked the Renaissance and qualified what it would take to get there.
+
+## Which Renaissance did he mean?
+
+Altman described three things: a reorganization of society beyond the technology itself, substantial scientific progress and new knowledge, and a burst of creativity across many fields as people put old and new ideas together in new ways.
+
+He contrasted that with the way many people lived through the Industrial Revolution. There were shifts, factories, repetitive tasks, and a feeling that the work made you less human. He acknowledged the material abundance that came with industrialization. It was the shape of daily life that he objected to.
+
+Horowitz supplied the other half. The Industrial Revolution made people more specialized. With AI, he said, everyone could do anything. Everyone could become a Renaissance person.
+
+There's something right about the structure of the analogy. Printing helped set off the Renaissance. A book that had to be copied page by page could be produced in hundreds of copies, and small pamphlets could sell for less. AI is the technology driving this round of change. In its September 2026 [DevDay recap](https://openai.com/index/devday-2026-recap/), OpenAI said the ChatGPT platform it was opening to developers could reach about 1.2 billion weekly users. Research cited in Stanford's [2026 AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) put generative AI adoption at roughly 53 percent in three years under its survey definition, faster than the personal computer or the internet.
+
+The two changes started in a similar way. They brought down the cost of getting hold of knowledge.
+
+## What the analogy leaves out
+
+The Renaissance brought humanism, but Europe also went through the Reformation and wars of religion.
+
+From 1494, Savonarola pushed for religious and political reform in Florence. He was executed in 1498. The Thirty Years' War ran from 1618 to 1648. Many parts of the Holy Roman Empire lost a great share of their population, though the losses varied enormously by place. In the Americas, many Indigenous communities suffered drastic population losses from disease, war, and colonial violence. In the German Peasants' War of 1524 and 1525, more than a hundred thousand people mobilized. Some seized towns and put forward demands. The revolt was suppressed and its leaders were executed.
+
+Renaissance individual awakening and the Thirty Years' War are both part of this stretch of European history. Looking back, we need to remember what people created and what violence did to their lives.
+
+Read the Renaissance as a story of everything going well, and an essential part of the picture disappears.
+
+![An AI-generated oil painting. Advanced technology on the left; the riders of plague, war, famine, and death on the right.](https://marcus-ql-zhu.github.io/hubenkendo/media/ai-renaissance/renaissance-cover.webp)
+
+## What was everyday life like?
+
+Most people in sixteenth-century Europe lived in the countryside. The Renaissance legacy we see in the cities takes in a fairly small part of the population.
+
+Literacy was uneven and historical estimates use different methods. For the German-speaking lands at the time of the Reformation, historian Robert Scribner estimated about 5 percent overall and between 10 and 30 percent in towns.
+
+Two other developments had a more direct effect on ordinary life.
+
+One was printing. Cheap pamphlets and pocket-sized books reached ordinary readers. Some could be bought at market stalls, including lives of saints, miracle stories, guides to cooking and farming, and books on astrology. The audience for print extended beyond people who could read. Books were read aloud, with people gathering around in taverns, at markets, and in workshops. Printing also helped some shared written forms travel farther.
+
+The other development was the loss and redistribution of the things people had relied on. Epidemics kept returning. In England, when some land was enclosed, households that had been able to graze their animals on common land lost the right to use it. After the Black Death, workers were scarce and wages rose. In 1351, England passed the Statute of Labourers in an effort to push wages back to pre-plague levels. A long rise in prices followed in sixteenth-century England, reducing the purchasing power of many wages. After the Reformation, Protestant and Catholic territories both established systems of censorship.
+
+People gained new freedoms and lost things they had depended on.
+
+More printed material didn't make access to knowledge equal. Where you lived and whether you could read still mattered. The Renaissance ideal of the all-rounder took teachers, leisure, and access to a city. It was an elite ideal.
+
+## Where we stand today
+
+Jamais Cascio, a futurist associated with the Institute for the Future, used four words to describe the time we're living in: Brittle, Anxious, Nonlinear, and Incomprehensible. Looking back on the framework, he said he came up with BANI in 2018.
+
+In December 2025, the Taiwanese magazine *Global Views Monthly* devoted a cover story to the age of anxiety. In its survey, 96.7 percent of respondents in Taiwan agreed that the world was changing faster than before and had become harder to predict and understand.
+
+Cascio was describing how people experience the world. Frequent, unexpected changes expose the brittleness of systems. A jumble of information makes it harder to know what to trust, and anxiety follows. Nonlinearity means effects are hard to predict from causes. The same effort can produce completely different results, often the opposite of what intuition suggests. Incomprehensibility describes things that are so confusing or absurd that a coherent explanation is hard to find.
+
+One widely shared reading treats the four terms as the collapse of four illusions. Brittleness breaks the illusion of strength: we thought what looked solid would hold. Anxiety breaks the illusion of control: we never had as much control as we thought. Nonlinearity breaks the illusion of predictability: cause and effect don't sit on a straight line. Incomprehensibility breaks the illusion of knowledge: data hasn't brought us all the understanding we expected.
+
+That reading misses an important point. In a BANI world, prediction is one of the least reliable things you can do.
+
+Cascio once put it this way: “We've gone from water to steam.” It's the same material, and the laws are the same. The phase has changed, and the old way of dealing with it no longer works.
+
+## BANI in the Renaissance
+
+Altman was talking about the structure of the Renaissance: society reorganized, and creativity broke out across many fields. Cascio was talking about what this kind of change feels like.
+
+They may be describing the same thing.
+
+Spread the sixteenth century out in front of you and it looks a lot like BANI for the people living through it.
+
+Brittleness showed up in monopolies. In the Middle Ages, knowledge, language, and opportunity were largely in the hands of a few. Books had to be copied by hand, and large volumes took especially hard work. Many authoritative texts were in Latin, so even a person who could get hold of one might be unable to read it. Where you could make a living often depended on land and status. The system looked solid. The Black Death took a huge toll in Europe in the mid-fourteenth century. In England, survivors had a chance to ask for higher wages. The first crack had opened.
+
+Anxiety showed up in information. The press brought cheap pamphlets into town life. It also let rumors, accusations, and statements deemed heretical travel faster than a messenger. Protestant and Catholic territories both instituted censorship after the Reformation. People accused of heresy could face execution or torture. Savonarola set out to rebuild Florence's moral life through preaching. Four years later, he was burned. People living through that period had to decide again and again what to believe, what to say, and what might happen if they said the wrong thing.
+
+Nonlinearity showed up in what happened when things were combined. Gutenberg didn't invent printing. Once reusable metal type, oil-based ink, and a press had been put together as a system, about 180 copies of the forty-two-line Bible were printed around 1455. By about 1500 there were hundreds of presses in Europe and millions of books had been printed. A set of techniques put together in a workshop became something an entire continent used. No step along the way made that outcome obvious.
+
+Incomprehensibility showed up in the Americas and in money. From 1492, silver, maize, and potatoes gradually reached Europe. Old World diseases such as smallpox traveled in the other direction. The influx of precious metals was one factor in rising sixteenth-century prices, and the purchasing power of wages fell in many places. The money in your hand bought less every year, though it was hard to see from the accounts what had gone wrong. In the German Peasants' War of 1524 and 1525, more than a hundred thousand people mobilized. Some seized towns. The revolt was suppressed and its leaders executed. Confronted with events they couldn't make sense of, people acted.
+
+Ordinary people had a BANI experience. The Renaissance gave them both cheap printed knowledge and a time when epidemics, wars, inflation, and enclosure changed where they stood. Cheap print was a new possibility. The disruptions were what many people had to live through.
+
+## My one piece of advice
+
+A Silicon Valley idealist might tell you to train yourself as an all-rounder, a Renaissance person. As an ordinary person, I think the most practical thing I can do is get myself ready. Getting ready means being able to take an interruption and begin again. Winning and predicting the future are different questions.
+
+I do my own preparation in the dojo. Kendo has given me three things:
+
+- Resilience is how quickly I get back up after being hit hard.
+- Giving it everything is the quick, decisive strike when I'm running out of strength and an opening appears.
+- *Kōken chiai*, coming to know and care for one another through crossing swords, can wait for another essay.
+
+What I like about kendo is how easy it is to check. If I want to know how ready I am, I put on my armor, find a partner, and find out.
+
+[Original on the dojo website](https://hubenkendo.cn/diary/ai-renaissance/)
+[Huben Kendo Dojo](https://hubenkendo.cn/)
+
+# Who Chose the Life You Want?
+
+Greedy algorithms, simulated annealing, and what wholehearted kendo practice has to do with choosing a career.
+
+Original byline A member of Huben Kendo Dojo · 2026-11-01
+
+https://marcus-ql-zhu.github.io/hubenkendo/en/diary/work-annealing-kendo/
+
+A few friends recently asked me for advice about changing jobs. I told them about two algorithms: greedy search and simulated annealing.
+
+The names sound technical. The ideas are pretty straightforward.
+
+A greedy algorithm picks the best option in front of it at each step. Applied to changing jobs, if income is the only thing you look at, you choose the offer with the highest pay every time.
+
+It makes for a simple decision. The choice that looks best right now, though, can be a long way from the choice that works best over time.
+
+Imagine you're in the mountains and can only walk uphill. When you get to a nearby summit, every direction leads down, so you stop. You've found a *local optimum*. There may be a higher peak farther away. The highest point in the whole range would be the *global optimum*. To get there, though, you have to come down first.
+
+If every step has to take you higher, you can never reach that higher mountain.
+
+Changing jobs can work the same way. Say an opportunity pays a little less but would take you into a field you'd like to work in for a long time. If all you compare is the next paycheck, it's easy to dismiss it outright. Nobody knows how things would turn out a few years later. You haven't given yourself a chance to consider that direction seriously.
+
+Simulated annealing offers another way to think about it.
+
+In a search, the algorithm accepts a better option, and sometimes accepts a worse one with a certain probability. That can keep it from getting stuck at a local optimum. Early on, it is more willing to explore. As the search goes on, it becomes less willing to accept worse options and gradually settles.
+
+What I take from it for career decisions is this: if you want to explore a direction worth investing in, you can allow some things to get worse for a while. How much of a cost you can bear, and why you think the move is worth trying, are judgments you still have to make. Trial and error has a cost. Simulated annealing can't promise to find the best life for you.
+
+One of the friends I spoke to decided to change jobs shortly afterward. It'll take time to see how that decision works out.
+
+Those conversations left me with a harder question.
+
+How do we decide whether a choice is any good in the first place?
+
+In optimization there's something called an objective function. Think of it as a scoring rule that tells the program what counts as better or worse. Make income the only thing that scores points and the program will look for a higher income. Whether you like the life that comes with it is outside the rule.
+
+In the previous essay I wrote about work and a person's worth. Talking about changing jobs led me back to a related question. What do we want from work in the first place?
+
+Income is convenient because you can compare it directly. What you like doing and how you'd like to live are often much harder to pin down. A number you can compare easily can end up doing most of the deciding.
+
+We're also hearing other people's accounts of what makes a good life every day. The media keep telling us which careers have a future and what sort of person counts as successful. Performance reviews and promotions lend those judgments some real weight. Income affects how you live; a position affects what opportunities you'll get. In that environment, a promotion and a raise can come to seem like goals that require no explanation.
+
+After a while, you seldom stop to ask how much of what you want those goals actually capture.
+
+I think it's worth noticing what a person is willing to pay for in the short run. If you're willing to earn a little less to do a certain kind of work, that at least tells you it matters to you. Following that trade-off a little further may tell you more than saying you want a better job.
+
+This has a difficulty of its own. Hear other people's expectations often enough and you'll take them for your own. When you make a decision, you're so used to the scoring rule that it's hard to stop and look at it.
+
+That's why I wanted to talk about kendo here.
+
+![An AI-generated wooden plaque inscribed with zenshin zenrei, or wholehearted commitment](https://marcus-ql-zhu.github.io/hubenkendo/media/work-annealing-kendo/zenshin-zenrei-plaque.webp)
+
+In an essay published by the All Japan Kendo Federation, the author of 剣道気論の行方 (Where Theories of Ki in Kendo Are Headed) discusses the philosopher Karlfried Graf Dürckheim's understanding of *hara*. He describes being present with one's whole body and spirit, and pursuing a unity of body and mind through physical practices such as posture and breathing.
+
+*Zenshin zenrei* means committing your whole body and mind. The way I understand it also comes from practice.
+
+During two hours of kendo I can put other things aside. My attention is on what's in front of me, so a problem at work doesn't have to occupy my mind the whole time. Occasionally the distance even helps me see a particular problem more clearly.
+
+What I value about those hours is that I can step away from familiar ways of being evaluated.
+
+At practice I don't have to calculate progress against the month's work plan or measure myself against the success story I just scrolled past. There's practice in front of me that deserves my attention, and I'm willing to give it everything I have. That's worth two hours in itself.
+
+Giving myself to something like that lets me get to know myself again. It turns out there are things outside work that I genuinely want to spend time on. Set income and position aside for a while and I still have feelings about how I live, and things I want to keep doing.
+
+I wrote before that there can be a life worth taking seriously outside work. When that becomes something you've actually lived, you have something more concrete to go on when you decide what matters to you.
+
+That's why I see kendo as a way of practicing honesty with myself. When I attend fully to what's in front of me, the judgments coming from elsewhere recede for a while. I can begin to tell what I like, and which things I've been chasing because the people around me have been chasing them too.
+
+It gives me time apart from the daily comparisons to pay attention to what I feel and be honest about it. When I go back to making decisions, I hope I can ask what the choice has to do with the life I want to live.
+
+We're entering a period with few precedents. The Industrial Revolution shifted a great deal of physical labor to machines. AI may relieve people of more of their mental labor. If intellectual assistance gets cheap enough to call on whenever we need it, one person will be able to do things that once took a whole team. There may be ideas worth trying now that we previously shelved for lack of knowledge or skills.
+
+When the printing press appeared, monks who copied manuscripts faced the prospect of machines taking over their work. The story of the monastery at St. Gall in Switzerland offers a different way to think about this. In that telling, the monks saw printing as a release. They had been copyists for centuries and could now spend more of their time as scholars. Time once spent copying could go to thinking, and hands once occupied making pages could turn them. They collected books and built a place for learning. The press didn't put an end to their intellectual work. It gave them a chance to do something else with it.
+
+A quotation attributed to Brother Gabriel of St. Gall in 1485 captures the idea: “The machine has taken away our old work. Thank God. Now we can begin our real work.”
+
+[Original on the dojo website](https://hubenkendo.cn/diary/work-annealing-kendo/)
+[Huben Kendo Dojo](https://hubenkendo.cn/)
+
+# If AI Can Do My Job Better Than I Can, What Would I Still Want to Do?
+
+Labubu, Go, and kendo offer different ways to think about a life beyond what the market pays us to do.
+
+Original byline A member of Huben Kendo Dojo · 2026-10-25
+
+https://marcus-ql-zhu.github.io/hubenkendo/en/diary/ai-human-worth-kendo/
+
+When Labubu was everywhere last year, one question kept coming up. What are these things actually for?
+
+A toy can't do the housework or help with your job. People who like it still want to take it home.
+
+In a 2023 talk, Pop Mart founder Wang Ning posed an interesting question. Imagine pulling the head off a MOLLY figure and finding a USB drive inside. Would people still buy so many? Add a function and people might start counting the flash drives they already own and wondering whether they need another.
+
+That made me think how easily we accept that a toy doesn't have to be useful. We tend to be less generous with ourselves.
+
+Whenever we do something, we ask what we'll get out of it. If we're going to learn something, it had better help at work. Sometimes we even justify resting as a way to recover enough energy to work again tomorrow.
+
+What happens if AI gets better than us at the work itself?
+
+## What else do we get from work?
+
+Emad Mostaque, the founder of Stability AI, discusses in *The Last Economy* how work provides several things at once. Besides an income, it gives us an identity and colleagues, a sense that we're contributing, and a rhythm for our days.
+
+That explains some of the unease around AI. If a machine can do something faster and cheaper that took you years to learn, you may also lose a familiar way of introducing yourself and some of the recognition that came with it.
+
+Industrialization handed a great deal of physical labor to machines. AI is starting to take on some mental tasks. No one can say just how far that will go. But there's already a question to face: how much should what our work is worth on the market determine how we understand ourselves?
+
+Marx wrote about alienated labor in his *Economic and Philosophic Manuscripts of 1844*. When people have no control over their work or its results, labor becomes something external, a means of getting by. That feeling of being estranged from what you spend your days doing is hardly foreign to life today.
+
+AI is forcing our generation to reconsider the relationship between work and the person doing it. Some tasks that once had to be done by people may eventually take much less human effort. How you want to live is still a question you'll have to answer for yourself.
+
+There will be pain along the way. If you lose your income, the first thing you have to deal with is how to live. Institutions will have to decide how to distribute the time saved and the gains from the technology. Freedom won't come automatically with a software update.
+
+We can take earning a living seriously and think ahead about what else we'd like to spend time on. Mostaque predicts that this change could arrive in under a thousand days. That's his forecast.
+
+## The machine won. Will people still play Go?
+
+Go has already gone through a change like this.
+
+In 2017, Ke Jie lost to AlphaGo. He went on playing professionally. That same year, after the match, he won 22 official games in a row and took the men's professional individual Go title at China's National Games.
+
+Machines surpassed people. Human matches still had winners and losers, and still produced games worth studying.
+
+For the rest of us, there's a more direct question. Most of us couldn't beat Ke Jie to begin with. Does that mean all the games we played before AlphaGo came along were a waste? You can play to win, or because you like puzzling over a position. Enjoying the game doesn't depend on being the best in the world.
+
+## What are we practicing in kendo?
+
+Most people practicing kendo today don't need swordsmanship to earn a living or settle an everyday conflict. Measured against those purposes, what we spend our time on is fairly useless.
+
+Kendo does, however, have a clear idea of what it is trying to accomplish. The All Japan Kendo Federation's 1975 *Concept of Kendo* includes this line:
+
+> 剣道は剣の理法の修錬による人間形成の道である
+
+It means, roughly, that kendo is a way to develop the person through training in the principles of the sword. The phrase *ningen keisei* means human development. The same statement puts courtesy, good faith, and continuing self-cultivation among the attitudes a practitioner should bring to training.
+
+There's still a clear winner and loser in kendo. When you stand in front of your partner, you're supposed to try to land a strike. Precisely because you want to win, practice brings up some concrete questions.
+
+Can you treat your partner properly after you lose? If you keep making the same mistake, are you willing to admit it and go back to the basics?
+
+You have to ask yourself those questions. Understanding the idea is easier than following through. If one practice doesn't go well, you can try again next time.
+
+Human development is something you can keep working at. Practicing kendo doesn't guarantee you'll have better manners or character than anyone else. The federation can put courtesy in its statement, but each practitioner has to show it in their dealings with others.
+
+I think there's an implication here for people living through the changes AI will bring.
+
+We don't have to wait for our jobs to be disrupted before looking for other parts of life to take seriously. We can leave time in the week now to practice something we care about and get to know people outside work. If your income changes, those experiences and relationships may give you a clearer idea of what else your life contains.
+
+Kendo is one choice. Some people like to paint; others want to play Go seriously. I like thinking about the question through kendo because it puts what it means to become a person into its own stated purpose, and asks practitioners to deal with that question through their actions.
+
+## Find one thing you'd like to do
+
+If I set money aside for a moment, what would I still want to do?
+
+It's a big question, but a small answer is fine. With no pay and no benefit to my career, would I still pick up a bamboo sword and spend an evening practicing?
+
+There's no need to find a noble reason right away.
+
+If every practice session has to prove how much you've improved or what a better person you've become, a hobby can start to feel like another job. You can come to kendo practice because you're curious or because it sounds fun. With time, you can work out why you want to stay.
+
+I hope AI means doing fewer things we have to do. We can start learning how we want to spend the time we get back. Earning a living still matters. So can the life we have outside work.
+
+You don't have to figure out the meaning of life before you go to kendo practice.
+
+[Original on the dojo website](https://hubenkendo.cn/diary/ai-human-worth-kendo/)
+[Huben Kendo Dojo](https://hubenkendo.cn/)
+
+# How Do You Stop Feeling Stuck While Waiting for an Important Reply?
+
+A kendo practice session gave me a way to think about waiting, uncertainty, and what I can still do.
+
+Original byline A member of Huben Kendo Dojo · 2026-09-27
+
+https://marcus-ql-zhu.github.io/hubenkendo/en/diary/uncertainty-tolerance/
+
+You sent an important client a message and haven't heard back. Your phone is within reach. Do you check it every few minutes? Maybe you're waiting for your manager to get back to you, or for a message from someone special.
+
+Silence can mean a lot of things. Maybe they haven't seen the message. Maybe they're still thinking. Maybe they simply don't want to reply. You have no way of knowing which.
+
+I find that the hardest part is often the stretch before an answer arrives. A disappointing answer can hurt, but at least you know what happened and can decide what to do next. While you're waiting, your mind writes several stories to explain the silence. You're halfway through something else when your attention goes back to that message.
+
+At practice today I noticed a member performing two movements in quick succession. First he deflected his partner's sword. Then he struck.
+
+I told him that if the movements always follow each other, his partner can read the rhythm without guessing. After that, it mostly comes down to who moves or reacts faster. A brief pause after the deflection changes things. It gives you a new moment in which to attack and leaves your partner with a decision to make.
+
+That beat is the hard part. You have to keep the intention to attack while dealing with the pressure of your partner closing in. Your partner has to work out whether you'll attack, wait, or change what you're doing. That's where surprise, fear, doubt, and confusion can creep in.
+
+Fighting games have a similar idea called a mix-up. Your opponent has to guess, and you have to decide when to act before they've worked it out. Guess wrong and you may get hit. That can help explain where the uncertainty comes from. What it feels like in your body is something you'd have to practice in the dojo.
+
+In the previous essay I wrote about *ken* and *tai*, attacking and waiting. The body is waiting; the readiness to attack remains. A swan looks still on the surface while its feet keep moving below. After deflecting your partner's sword, you may look still, but you still need to be ready for the next movement.
+
+Waiting for a message differs from a round of kendo. The person on the other end knows why they haven't replied. You don't. In kendo, the practitioner deliberately leaves room for a choice. Both situations can put you under pressure while the outcome is unsettled. In the dojo, you can return to that feeling in a concrete situation again and again.
+
+In psychological terms, this is about tolerance of uncertainty: being able to observe, make a judgment, and keep acting before you have an answer. You don't have to get rid of the anxiety on the spot. If you can see what's in front of you and find something you can do now, you've already given yourself a little more room to act. With practice the pressure can feel more familiar. You can still get tense, but you have a little more room to notice and choose.
+
+A round in the dojo has a clear beginning and end. When it ends, so does that stretch of pressure. Next time you face each other, you begin again. I think it's worth being able to practice bearing that feeling somewhere bounded and repeatable. Waiting in everyday life rarely has such a clean ending, and the cost of practicing there can be much higher.
+
+If the worry keeps coming back, you can try worry postponement. Write the thought down, set a time to return to it, and do what's in front of you for now. A 2023 study found that this can reduce day-to-day worry. If a work message has a deadline, decide when to follow up. Otherwise, put the phone down for a while and get on with what you were doing.
+
+## Reference
+
+- [Dippel et al. (2023), a meta-analysis of how worry postponement affects everyday worry](https://doi.org/10.1007/s41811-023-00193-x)
+
+[Original on the dojo website](https://hubenkendo.cn/diary/uncertainty-tolerance/)
+[Huben Kendo Dojo](https://hubenkendo.cn/)
+
+# Expression Is Getting Cheaper. Experience Still Has No Shortcut.
+
+What a kendo technique and a contract negotiation taught me about what AI can explain and what I still have to experience.
+
+Original byline A member of Huben Kendo Dojo · 2026-09-21
+
+https://marcus-ql-zhu.github.io/hubenkendo/en/diary/expression-cheap-experience-no-shortcut/
+
+There's a response in kendo called *nuki-dō*. When a partner comes straight in to strike your head, you move only far enough to let the sword pass and strike their torso protector at the same time. The movements are fairly simple when you break them down. The difficulty is timing.
+
+As your partner starts moving, commits, and the sword's path becomes clear, you have to wait, and then wait a little longer. You act in the tiny interval when they can no longer change course. If you're afraid, your body moves early. Your partner can react to that and still hit you. Move too late and you've already been struck.
+
+That's what makes *nuki-dō* difficult. You can't move ahead of the moment and you can't hesitate when it arrives.
+
+## From the idea to the body
+
+I'd practiced this technique for years. I understood how it was supposed to work. In practice, it still didn't come easily.
+
+Once I could travel freely to Japan again in 2024, I went to Yokkaichi in Mie Prefecture. I met two teachers I'd never met in person before, seventh-dan Junichi Fukuzawa and sixth-dan Atsunori Inagaki, and practiced with them for seven days straight.
+
+There was no sudden breakthrough. It happened little by little. Every day I faced people strong enough that I more or less stopped expecting to win. That let me put some of the mental baggage down and train according to what my body was telling me. Something I'd long understood in theory started to turn into something I could feel.
+
+For a long time I'd assumed I needed a clearer explanation. But there's a stretch between understanding an instruction and being able to carry it out that only practice can cover. A teacher can tell you when to wait and how to move in. When a sword is coming toward you, it still falls to you to do it under pressure.
+
+## Attacking and waiting
+
+I recently reread a kendo book I translated and published. It discusses *ken* and *tai*, attacking and waiting, alongside the idea of emptiness. The book says that attacking and waiting can be one state. You remain able to do either. Your body is ready to move, while your mind is free to see what happens.
+
+One passage on torso strikes talks about being full of the spirit of attacking and waiting, in a state of *mushin*, or no-mind. Emptiness here still includes judgment, readiness, and the ability to accept a consequence. You know what you're waiting for and what you're prepared to accept. Your body remains free to move, and your mind doesn't rush ahead of it.
+
+You can't learn to ride a bicycle by reading a book.
+
+A book can tell you about balance, center of gravity, steering, and brakes. Once you've understood all of it, you still have to take the bike outside and go through wobbling, tipping, and finding your direction again. Kendo has a part like that too. You can watch videos, read books, listen to teachers, learn the steps of *nuki-dō*, and understand what attacking and waiting, no-mind, and an unmoved mind mean. But how your body reacts when a sword actually comes up in front of you, how early fear kicks in, and whether you can wait until the path of the sword is set are things you learn by getting hit and trying again.
+
+An explanation alone can't hand that experience to somebody else.
+
+## A contract negotiation
+
+A few days ago at work, I ran into a moment that felt like *nuki-dō*.
+
+Someone on my team was negotiating a contract rate with a major client. The client mattered to him personally and had helped him earn a promotion. As the client's business grew, it gained bargaining power and wanted its suppliers to lower their rates.
+
+He was torn and thought he should negotiate further. I asked what his bottom line was.
+
+He gave me a number.
+
+“So if you can't agree on that number, will you walk away?”
+
+“No. We definitely have to keep working with this client.”
+
+“Then do you actually have a bottom line?”
+
+He didn't have an answer.
+
+He knew he was supposed to set a bottom line, and he'd named one. But there was no decision attached to the figure. If you're going to accept the deal regardless, the number is a wish.
+
+Later I thought there was a simple way to put the strongest position you can be in during a negotiation.
+
+I want to make the deal, and I can live without it.
+
+Wanting the deal means you're still working for it. Being able to live without it means that your bottom line is real and you're willing to accept what comes with it. When both are true, you can put your attention back on the person across from you. You can keep waiting and act when the moment comes.
+
+You can keep a goal in view and leave room for the deal to fall through. You can want something without letting your fear of losing it make every decision. Then there's room to observe, wait, and judge.
+
+It's much the same with *nuki-dō*. Of course you want to land the strike and avoid being hit. If you need too badly for things to go one way, your body is likely to move too soon. The readiness to attack or wait comes with a real option to step away and some restraint about the outcome.
+
+## AI can explain an experience. You still have to go through it.
+
+People are anxious about AI and give it almost extravagant praise at the same time. AI can break down *nuki-dō*, explain attacking and waiting or emptiness from a book, and turn a contract negotiation into a list of bottom lines, alternatives, and concessions. Given your training notes, it can even help you review when you moved too soon.
+
+All of this is useful. It makes writing faster, information easier to find, and ideas easier to explain.
+
+But AI hasn't stood one sword's length away waiting for someone to move. It hasn't held back that first impulse as a strike closes in, been hit on the head, or felt the difference between striking from slightly too far away and getting the distance right. It can make sense of the relationships among the words. It can't turn them into a person's judgment under pressure on their behalf.
+
+The same goes for the contract. AI can remind you to set a bottom line, prepare alternatives, and identify what the other party wants. Once you're sitting across from a client who helped you in the past, you have to face what your fear of losing them is doing to your judgment. Words can carry part of that; you have to carry the rest.
+
+Expression is getting cheaper in the age of AI. Organizing, rewriting, translating, explaining, and generating all take less time. Experience still has no shortcut. Remaining steady under pressure, or keeping your judgment when you badly want a result, comes through practice, being willing to get hit, and spending time with failure and waiting.
+
+## The sword as Zen in motion
+
+I don't know much about Zen practice. But I know nobody can practice it for you. In kendo, too, you have to walk into the dojo yourself.
+
+You can listen to an explanation or ask AI to organize the ideas. Then, through a long period of ordinary practice against real partners, the answer can gradually become something your body knows.
+
+You can't learn to ride a bicycle by reading a book. Knowing how *nuki-dō* is supposed to work won't make you hold your ground automatically when a sword is coming toward you. You have to go to a dojo, get hit and land a strike, feel the pressure of someone coming at you, and learn to be both careful and ready to attack. There are long spells when you see no progress, and then a day when you notice you did one small thing better than you used to.
+
+Watching and reading can't give you those things on their own, and AI can't do them for you.
+
+The book calls the sword Zen in motion. For me that doesn't require a sophisticated explanation of Zen. It reminds me how many ideas only become yours once you've felt them in your own body.
+
+Expression is getting cheaper. Experience still has no shortcut.
+
+If you want to know what kendo is, the surest way is still to pick up a bamboo sword, face a partner, and begin.
+
+[Original on the dojo website](https://hubenkendo.cn/diary/expression-cheap-experience-no-shortcut/)
+[Huben Kendo Dojo](https://hubenkendo.cn/)
+
+# After Running Five Codex Sessions at Once, I Went to Kendo Practice
+
+What kendo practice did for my attention after months of intensive AI-assisted coding.
+
+Original byline Marcus · 2026-08-09
+
+https://marcus-ql-zhu.github.io/hubenkendo/en/diary/agent-kendo-diary/
+
+I recently looked at my Codex usage statistics. My cumulative token count had reached 13.15 billion, with a peak count of 1.03 billion. My longest conversation lasted 23 hours and 22 minutes.
+
+Those figures look a little outlandish. I still haven't worked out exactly how they were measured. For me, they say one thing: with Tibo repeatedly resetting my usage allowance, I used Codex heavily for several months.
+
+## My Codex usage stats
+
+I'd been doing intensive vibe coding since February. I averaged four or five hours a day and sometimes ran five sessions at once. During the week I still had my day job, which was mentally demanding in its own right. At night, my attention kept switching among Codex sessions.
+
+After a while I realized that going to kendo practice gave me a break from the continuous mental load.
+
+Kendo takes concentration too. Standing in front of a partner, I have to give them my full attention. If my mind is still at work, the feedback usually comes quickly.
+
+## I get hit.
+
+There's something funny about it. On the computer I can switch back and forth between five sessions. In kendo I don't get that luxury. My partner won't stop to let me finish whatever is running through my head.
+
+I have to put work aside and look at the person in front of me.
+
+I like being forced to do that. I'm still making judgments and reacting, but only to the movement in front of me. I don't have work and several conversations going in the background at the same time.
+
+My day job and evening vibe coding had begun to run into each other. My brain was always dealing with a problem. Kendo interrupted that for a while, and for me, that was real relief.
+
+The work is still there. The unfinished sessions haven't gone away. I just haven't thought about them for a while.
+
+That's my own experience. I don't know whether kendo does the same thing for other people. What it gives me is a very specific kind of focus. The moment I start thinking about work again, getting hit lets me know.
+
+[Original on the dojo website](https://hubenkendo.cn/diary/agent-kendo-diary/)
+[Huben Kendo Dojo](https://hubenkendo.cn/)

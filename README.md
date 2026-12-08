@@ -1,7 +1,10 @@
-# Huben Kendo Website
+# Marcus’s Blog
 
-Static GitHub Pages publication for Jian Dao Hu Ben Guan.
+Bilingual personal essays on AI, work, and kendo. GitHub Pages publishes the static `blog/` directory.
 
-Live URL: https://marcus-ql-zhu.github.io/hubenkendo/
+- [中文](https://marcus-ql-zhu.github.io/hubenkendo/)
+- [English](https://marcus-ql-zhu.github.io/hubenkendo/en/)
+
+The separate `site/` directory is the static release for [Huben Kendo Dojo](https://hubenkendo.cn/).
 
 The previous AI GF maker site is preserved on the `archive/ai-gf-maker-before-huben-20260810` branch.

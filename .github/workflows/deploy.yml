@@ -1,9 +1,12 @@
-name: Deploy Huben Kendo site
+name: Deploy Marcus's personal blog
 
 on:
   push:
     branches:
       - main
+    paths:
+      - 'blog/**'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
@@ -27,7 +30,7 @@ jobs:
       - name: Upload static artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: blog
       - name: Wait for artifact metadata
         run: sleep 10
       - name: Deploy to GitHub Pages
