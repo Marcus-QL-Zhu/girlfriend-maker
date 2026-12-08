@@ -5,8 +5,15 @@
   <link>https://hubenkendo.cn/diary/</link>
   <description>剑道实践与 AI 时代的思考 —— 剑道虎贲馆（上海长宁）</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
   <atom:link href="https://hubenkendo.cn/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>如果 AI 带来一场文艺复兴</title>
+    <link>https://hubenkendo.cn/diary/ai-renaissance/</link>
+    <guid isPermaLink="true">https://hubenkendo.cn/diary/ai-renaissance/</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <description>从奥特曼的文艺复兴类比和 BANI 谈普通人如何面对变化，以及作者从练剑中学到的准备。</description>
+  </item>
   <item>
     <title>你想要的生活，是谁替你选的</title>
     <link>https://hubenkendo.cn/diary/work-annealing-kendo/</link>
